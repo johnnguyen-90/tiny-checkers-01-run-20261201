@@ -1,7 +1,7 @@
 import json,os,sys,urllib.request
 U=os.environ.get("MAKEFUN_ENV_URL") or sys.exit("no env")
 F="abcdefgh"
-TT={};N=0;LIM=20000
+TT={};N=0;LIM=50000
 class A(Exception):pass
 def post(p,b):
  q=urllib.request.Request(U+p,data=json.dumps(b).encode(),headers={"content-type":"application/json"})
